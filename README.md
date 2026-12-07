@@ -1,6 +1,8 @@
 # Blog-Website
 ### Colour Scheme
-* Purple, black, white
+* Purple
+* black
+* white
 
 ### Pages
 * Home
