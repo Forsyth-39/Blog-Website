@@ -8,6 +8,10 @@
 * Home
 * About me
 * Projects
+* Login
+* Create posts
+* Edit posts
+* Delete posts
 
 
 ### Intended Audience
