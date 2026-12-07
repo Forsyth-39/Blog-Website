@@ -7,6 +7,7 @@
 ### Pages
 * Home
 * Login
+* Admin Panel
 * Create posts
 * Edit posts
 * Delete posts
